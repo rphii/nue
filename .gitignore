@@ -6,6 +6,7 @@
 *.swp
 *.tmp
 *.json
+*.png
 *perf.data*
 *callgrind.out.*
 temp
